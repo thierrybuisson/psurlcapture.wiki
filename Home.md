@@ -1,9 +1,10 @@
 **Project Description**
+
  Image screen capture several url listed into a text file.
 
 ****Why this script ?****
 
- As a sharepoint administrator, i needed a fast configuration script to capture client portal.
+As a sharepoint administrator, i needed a fast configuration script to capture client portal.
 
 One of the requirement was to capture the full height page in one time.
 
