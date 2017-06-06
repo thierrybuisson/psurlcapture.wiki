@@ -14,10 +14,10 @@ That's why this project use iecapt.exe wich allows this functionnality. If you w
 
 ** Quick start guide... **
 
-1.Make sure you have powershell V2 installed into your computer 
+1.Make sure you have powershell V2 installed into your computer
 2.Download PSURLCapture, and unzip to c:\adminscripts\codeplex for example 
 3.Open psurlcapture.txt and list URL you want to capture (one URL per line) 
-4.Run startup.bat with Administrator rights. 
+4.Run startup.bat with Administrator rights.
 
 You will find more examples on how to run PSURLCapture in startup.bat
 
