@@ -12,7 +12,7 @@ This script also work with internet sites
 
 That's why this project use iecapt.exe wich allows this functionnality. If you want more informations about iecapt, please see : http://iecapt.sourceforge.net/
 
-** Quick start guide... **
+**** Quick start guide... ****
 
 1.Make sure you have powershell V2 installed into your computer
 
@@ -25,5 +25,5 @@ That's why this project use iecapt.exe wich allows this functionnality. If you w
 
 You will find more examples on how to run PSURLCapture in startup.bat
 
-Have fun !
+**Have fun !**
 
